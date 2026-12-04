@@ -1,0 +1,143 @@
+{
+  "DATA_MODE": "OFFLINE_DEMO (simulated weather) - rerun with --weather noaa for real results",
+  "split": {
+    "train": [
+      "2022-12-27",
+      "2024-03-31",
+      12655
+    ],
+    "validation": [
+      "2024-04-01",
+      "2024-06-30",
+      2501
+    ],
+    "test": [
+      "2024-07-01",
+      "2024-12-30",
+      4844
+    ]
+  },
+  "late_rate": {
+    "train": 0.3603,
+    "test": 0.3092
+  },
+  "oracle_auc_test": 0.7328,
+  "ablation_test": {
+    "M0 Baseline": {
+      "roc_auc": 0.6101,
+      "pr_auc": 0.4117,
+      "brier_raw": 0.2069,
+      "at_0.50": {
+        "threshold": 0.5,
+        "precision": 0.514,
+        "recall": 0.0734,
+        "f1": 0.1285,
+        "alert_rate": 0.0442
+      },
+      "n_features": 38,
+      "best_iteration": 247
+    },
+    "M1 + Synthetic ops signals": {
+      "roc_auc": 0.7068,
+      "pr_auc": 0.5309,
+      "brier_raw": 0.1882,
+      "at_0.50": {
+        "threshold": 0.5,
+        "precision": 0.5798,
+        "recall": 0.3104,
+        "f1": 0.4043,
+        "alert_rate": 0.1656
+      },
+      "n_features": 49,
+      "best_iteration": 264
+    },
+    "M2 + Real external signals": {
+      "roc_auc": 0.6117,
+      "pr_auc": 0.415,
+      "brier_raw": 0.2065,
+      "at_0.50": {
+        "threshold": 0.5,
+        "precision": 0.5397,
+        "recall": 0.0861,
+        "f1": 0.1485,
+        "alert_rate": 0.0493
+      },
+      "n_features": 42,
+      "best_iteration": 232
+    },
+    "M3 Chainmetry (full)": {
+      "roc_auc": 0.7112,
+      "pr_auc": 0.5354,
+      "brier_raw": 0.1874,
+      "at_0.50": {
+        "threshold": 0.5,
+        "precision": 0.584,
+        "recall": 0.3224,
+        "f1": 0.4155,
+        "alert_rate": 0.1707
+      },
+      "n_features": 53,
+      "best_iteration": 440
+    }
+  },
+  "chainmetry_final_test": {
+    "roc_auc": 0.7089,
+    "pr_auc": 0.5198,
+    "brier_calibrated": 0.1885,
+    "at_locked_threshold": {
+      "threshold": 0.4,
+      "precision": 0.5351,
+      "recall": 0.4533,
+      "f1": 0.4908,
+      "alert_rate": 0.262
+    },
+    "expected_cost_test": 1055000.0,
+    "cost_if_no_model_alerts_none": 1498000.0,
+    "cost_if_alert_all": 1338400.0,
+    "cost_saved_vs_best_naive_pct": 21.17
+  },
+  "auc_lift_full_vs_baseline_95ci": {
+    "mean": 0.1009,
+    "lo": 0.0851,
+    "hi": 0.1184
+  },
+  "auc_lift_from_real_external_95ci": {
+    "mean": 0.0044,
+    "lo": 0.0001,
+    "hi": 0.0085
+  },
+  "costs": {
+    "missed_late": 1000.0,
+    "false_alert": 400.0,
+    "max_alert_rate": 0.4
+  },
+  "top_alert_driver_share": {
+    "expected backorder days": 0.3034,
+    "destination port congestion": 0.2065,
+    "active disruption severity": 0.1875,
+    "supplier risk score": 0.0977,
+    "shipping service tier": 0.0599,
+    "inventory shortage": 0.0457,
+    "supplier historical OTIF": 0.0418,
+    "severe weather at destination port (NOAA/NWS)": 0.0276,
+    "port wait hours": 0.0126,
+    "supplier financial stress": 0.0071
+  },
+  "global_importance_mean_abs_shap": {
+    "shipping_service": 0.30979999899864197,
+    "port_congestion_index": 0.26969999074935913,
+    "supplier_risk_score": 0.22020000219345093,
+    "expected_backorder_days": 0.2004999965429306,
+    "inventory_shortage_flag": 0.19499999284744263,
+    "historical_otif": 0.15569999814033508,
+    "avg_port_wait_hours": 0.13259999454021454,
+    "disruption_severity": 0.1264999955892563,
+    "port_wx_severity": 0.11659999936819077,
+    "news_event_score": 0.1137000024318695,
+    "financial_stress_score": 0.09049999713897705,
+    "supplier_late_rate_90d": 0.05700000002980232,
+    "defect_rate_pct": 0.05310000106692314,
+    "transport_mode": 0.03959999978542328,
+    "scheduled_transit_days": 0.03759999945759773
+  }
+}

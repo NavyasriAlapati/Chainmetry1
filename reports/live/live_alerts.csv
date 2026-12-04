@@ -1,0 +1,8 @@
+state,event,severity,urgency,family,onset,ends,area
+TX,Hurricane Warning,Extreme,Expected,tropical,2026-10-13T00:00:00Z,2026-10-16T00:00:00Z,"Test zone, TX"
+TX,Flash Flood Watch,Severe,Expected,flood,2026-10-13T06:00:00Z,2026-10-15T06:00:00Z,"Test zone, TX"
+GA,Tropical Storm Watch,Severe,Expected,tropical,2026-10-15T00:00:00Z,2026-10-17T00:00:00Z,"Test zone, GA"
+WA,Gale Warning,Moderate,Expected,marine,2026-10-12T12:00:00Z,2026-10-13T12:00:00Z,"Test zone, WA"
+IL,Wind Advisory,Minor,Expected,wind,2026-10-12T15:00:00Z,2026-10-12T23:00:00Z,"Test zone, IL"
+AZ,Red Flag Warning,Severe,Expected,fire,2026-10-12T18:00:00Z,2026-10-13T03:00:00Z,"Test zone, AZ"
+NJ,Coastal Flood Advisory,Minor,Expected,flood,2026-10-14T00:00:00Z,2026-10-14T12:00:00Z,"Test zone, NJ"

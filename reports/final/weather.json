@@ -1,0 +1,431 @@
+{
+  "mode": "NWS_LIVE",
+  "fetched_at": "2026-10-30T03:17:02.262496+00:00",
+  "weather_changes_score": false,
+  "states_queried": [
+    "AZ",
+    "CA",
+    "GA",
+    "IL",
+    "MA",
+    "NC",
+    "NJ",
+    "NY",
+    "TX",
+    "WA"
+  ],
+  "interpretation": "Active alerts are context, not complete forecasts. An absent alert does not establish safe weather.",
+  "alerts": [
+    {
+      "state": "AZ",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "family": "flood",
+      "onset": "2026-10-30T06:00:00-07:00",
+      "ends": "2026-10-30T18:00:00-07:00",
+      "area": "Aguila Valley; Northwest Valley; Tonopah Desert; Gila Bend; Buckeye/Avondale; Cave Creek/New River; Deer Valley; Central Phoenix; North Phoenix/Glendale; New River Mesa; Scottsdale/Paradise Valley; Rio Verde/Salt River; East Valley; Fountain Hills/East Mesa; South Mountain/Ahwatukee; Southeast Valley/Queen Creek; Northwest Pinal County; West Pinal County; Apache Junction/Gold Canyon; Sonoran Desert Natl Monument"
+    },
+    {
+      "state": "AZ",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "family": "flood",
+      "onset": "2026-10-30T12:00:00-07:00",
+      "ends": "2026-10-30T22:00:00-07:00",
+      "area": "Superior; Tonto Basin; Mazatzal Mountains; Pinal/Superstition Mountains; San Carlos; Dripping Springs; Globe/Miami; Southeast Gila County"
+    },
+    {
+      "state": "AZ",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "family": "flood",
+      "onset": "2026-10-31T23:00:00-07:00",
+      "ends": "2026-11-02T05:00:00-07:00",
+      "area": "Aguila Valley; Northwest Valley; Tonopah Desert; Gila Bend; Buckeye/Avondale; Cave Creek/New River; Deer Valley; Central Phoenix; North Phoenix/Glendale; New River Mesa; Scottsdale/Paradise Valley; Rio Verde/Salt River; East Valley; Fountain Hills/East Mesa; South Mountain/Ahwatukee; Southeast Valley/Queen Creek; Northwest Pinal County; West Pinal County; Apache Junction/Gold Canyon; Sonoran Desert Natl Monument"
+    },
+    {
+      "state": "AZ",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "family": "flood",
+      "onset": "2026-10-31T23:00:00-07:00",
+      "ends": "2026-11-02T05:00:00-07:00",
+      "area": "Superior; Tonto Basin; Mazatzal Mountains; Pinal/Superstition Mountains; San Carlos; Dripping Springs; Globe/Miami; Southeast Gila County"
+    },
+    {
+      "state": "AZ",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "family": "flood",
+      "onset": "2026-10-30T10:00:00-07:00",
+      "ends": "2026-10-30T22:00:00-07:00",
+      "area": "Yavapai County Mountains; Northern Gila County; Yavapai County Valleys and Basins; Oak Creek and Sycamore Canyons"
+    },
+    {
+      "state": "AZ",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "family": "flood",
+      "onset": "2026-10-31T23:00:00-07:00",
+      "ends": "2026-11-02T05:00:00-07:00",
+      "area": "Kaibab Plateau; Marble and Glen Canyons; Grand Canyon Country; Coconino Plateau; Northeast Plateaus and Mesas Hwy 264 Northward; Chinle Valley; Chuska Mountains and Defiance Plateau; Little Colorado River Valley in Coconino County; Little Colorado River Valley in Navajo County; Little Colorado River Valley in Apache County; Western Mogollon Rim; Eastern Mogollon Rim; White Mountains; Black Mesa Area; Northeast Plateaus and Mesas South of Hwy 264"
+    },
+    {
+      "state": "AZ",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "family": "flood",
+      "onset": "2026-10-31T23:00:00-07:00",
+      "ends": "2026-11-02T05:00:00-07:00",
+      "area": "Yavapai County Mountains; Northern Gila County; Yavapai County Valleys and Basins; Oak Creek and Sycamore Canyons"
+    },
+    {
+      "state": "AZ",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "family": "flood",
+      "onset": "2026-10-31T23:00:00-07:00",
+      "ends": "2026-11-02T05:00:00-07:00",
+      "area": "Tohono O'odham Nation including Sells; Upper Santa Cruz River and Altar Valleys including Nogales; Tucson Metro Area including Tucson/Green Valley/Marana/Vail; South Central Pinal County including Eloy/Picacho Peak State Park; Southeast Pinal County including Kearny/Mammoth/Oracle; Upper San Pedro River Valley including Sierra Vista/Benson; Upper Gila River and Aravaipa Valleys including Clifton/Safford; White Mountains of Graham and Greenlee Counties including Hannagan Meadow; Galiuro and Pinaleno Mountains including Mount Graham; Dragoon/Mule/Huachuca and Santa Rita Mountains including Bisbee/Canelo Hills/Madera Canyon; Santa Catalina and Rincon Mountains including Mount Lemmon/Summerhaven; Baboquivari Mountains including Kitt Peak"
+    },
+    {
+      "state": "CA",
+      "event": "Winter Weather Advisory",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "family": "winter",
+      "onset": "2026-10-31T08:00:00-07:00",
+      "ends": "2026-11-01T08:00:00-07:00",
+      "area": "Yosemite NP outside of the valley; Upper San Joaquin River; Kaiser to Rodgers Ridge; Kings Canyon NP; Sequoia NP"
+    },
+    {
+      "state": "CA",
+      "event": "Coastal Flood Advisory",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "family": "flood",
+      "onset": "2026-10-29T15:10:00-07:00",
+      "ends": "2026-10-31T18:00:00-07:00",
+      "area": "Coastal North Bay Including Point Reyes National Seashore; San Francisco Peninsula Coast"
+    },
+    {
+      "state": "CA",
+      "event": "Coastal Flood Advisory",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "family": "flood",
+      "onset": "2026-10-29T15:10:00-07:00",
+      "ends": "2026-11-01T19:00:00-07:00",
+      "area": "San Francisco; North Bay Interior Valleys; San Francisco Bay Shoreline; Northern Monterey Bay; Southern Monterey Bay and Big Sur Coast"
+    },
+    {
+      "state": "CA",
+      "event": "Frost Advisory",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "family": "heat_cold",
+      "onset": "2026-10-30T01:00:00-07:00",
+      "ends": "2026-10-30T10:00:00-07:00",
+      "area": "Northern Coastal Humboldt; Northeastern Interior Humboldt; Southeastern Interior Humboldt; Northwestern Interior Mendocino; Northeastern Interior Mendocino; Northern Lake"
+    },
+    {
+      "state": "CA",
+      "event": "Coastal Flood Advisory",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "family": "flood",
+      "onset": "2026-10-29T13:29:00-07:00",
+      "ends": "2026-10-30T14:00:00-07:00",
+      "area": "San Luis Obispo County Beaches; Santa Barbara County Central Coast Beaches; Santa Barbara County Southwestern Coast; Santa Barbara County Southeastern Coast; Ventura County Beaches; Malibu Coast; Los Angeles County Beaches"
+    },
+    {
+      "state": "CA",
+      "event": "Coastal Flood Advisory",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "family": "flood",
+      "onset": "2026-10-29T13:29:00-07:00",
+      "ends": "2026-10-30T14:00:00-07:00",
+      "area": "Catalina and Santa Barbara Islands"
+    },
+    {
+      "state": "CA",
+      "event": "Coastal Flood Advisory",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "family": "flood",
+      "onset": "2026-10-29T13:21:00-07:00",
+      "ends": "2026-10-30T14:00:00-07:00",
+      "area": "San Diego County Coastal Areas; Orange County Coastal"
+    },
+    {
+      "state": "CA",
+      "event": "Winter Weather Advisory",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "family": "winter",
+      "onset": "2026-10-31T08:00:00-07:00",
+      "ends": "2026-11-01T08:00:00-07:00",
+      "area": "Sierra Nevada of Sierra-Nevada-Placer Counties Above 5000 ft Including Interstate 80; Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft Including Highway 50; Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft"
+    },
+    {
+      "state": "CA",
+      "event": "Winter Weather Advisory",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "family": "winter",
+      "onset": "2026-10-31T08:00:00-07:00",
+      "ends": "2026-11-01T08:00:00-07:00",
+      "area": "Greater Lake Tahoe Area; Greater Lake Tahoe Area"
+    },
+    {
+      "state": "CA",
+      "event": "Winter Weather Advisory",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "family": "winter",
+      "onset": "2026-10-31T08:00:00-07:00",
+      "ends": "2026-11-01T08:00:00-07:00",
+      "area": "Mono"
+    },
+    {
+      "state": "GA",
+      "event": "Rip Current Statement",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "family": "marine",
+      "onset": "2026-10-29T19:36:00-04:00",
+      "ends": "2026-10-30T20:00:00-04:00",
+      "area": "Coastal Bryan; Coastal Chatham; Coastal Liberty; Coastal McIntosh"
+    },
+    {
+      "state": "GA",
+      "event": "Coastal Flood Advisory",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "family": "flood",
+      "onset": "2026-10-29T13:56:00-04:00",
+      "ends": "2026-10-30T15:00:00-04:00",
+      "area": "Coastal Glynn; Coastal Camden"
+    },
+    {
+      "state": "GA",
+      "event": "Rip Current Statement",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "family": "marine",
+      "onset": "2026-10-29T13:56:00-04:00",
+      "ends": "2026-11-01T20:00:00-04:00",
+      "area": "Coastal Glynn; Coastal Camden"
+    },
+    {
+      "state": "MA",
+      "event": "Special Weather Statement",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "family": "other",
+      "onset": "2026-10-29T14:56:00-04:00",
+      "ends": "2026-10-30T06:15:00-04:00",
+      "area": "Northern Berkshire; Southern Berkshire"
+    },
+    {
+      "state": "MA",
+      "event": "Special Weather Statement",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "family": "other",
+      "onset": "2026-10-29T14:47:00-04:00",
+      "ends": "2026-10-30T18:15:00-04:00",
+      "area": "Hartford; Tolland; Windham; Western Franklin; Eastern Franklin; Northern Worcester; Central Middlesex County; Western Essex; Eastern Essex; Western Hampshire; Western Hampden; Eastern Hampshire; Eastern Hampden; Southern Worcester; Western Norfolk; Southeast Middlesex; Suffolk; Eastern Norfolk; Northern Bristol; Western Plymouth; Eastern Plymouth; Southern Bristol; Southern Plymouth; Northwest Middlesex County; Northwest Providence; Southeast Providence; Western Kent; Eastern Kent; Bristol; Washington; Newport; Block Island"
+    },
+    {
+      "state": "NY",
+      "event": "Special Weather Statement",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "family": "other",
+      "onset": "2026-10-29T15:13:00-04:00",
+      "ends": "2026-10-30T18:00:00-04:00",
+      "area": "Orange; Putnam; Rockland; Northern Westchester; Southern Westchester"
+    },
+    {
+      "state": "NY",
+      "event": "Special Weather Statement",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "family": "other",
+      "onset": "2026-10-29T13:53:00-04:00",
+      "ends": "2026-10-30T06:00:00-04:00",
+      "area": "Sullivan"
+    },
+    {
+      "state": "NY",
+      "event": "Special Weather Statement",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "family": "other",
+      "onset": "2026-10-29T13:36:00-04:00",
+      "ends": "2026-10-30T06:15:00-04:00",
+      "area": "Northern Saratoga; Northern Warren; Northern Washington; Western Schenectady; Eastern Schenectady; Southern Saratoga; Western Albany; Eastern Albany; Western Rensselaer; Eastern Rensselaer; Western Greene; Eastern Greene; Western Columbia; Eastern Columbia; Western Ulster; Eastern Ulster; Western Dutchess; Eastern Dutchess; Southeast Warren; Southern Washington"
+    },
+    {
+      "state": "TX",
+      "event": "Coastal Flood Advisory",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "family": "flood",
+      "onset": "2026-10-29T20:41:00-05:00",
+      "ends": "2026-10-31T08:00:00-05:00",
+      "area": "Aransas Islands; Kleberg Islands; Nueces Islands; Calhoun Islands"
+    },
+    {
+      "state": "TX",
+      "event": "Flood Advisory",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "family": "flood",
+      "onset": "2026-10-29T18:02:00-05:00",
+      "ends": "2026-10-30T00:00:00-05:00",
+      "area": "Edwards, TX; Kinney, TX; Val Verde, TX"
+    },
+    {
+      "state": "TX",
+      "event": "Flood Advisory",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "family": "flood",
+      "onset": "2026-10-29T16:38:00-06:00",
+      "ends": "2026-10-29T22:45:00-06:00",
+      "area": "El Paso, TX"
+    },
+    {
+      "state": "TX",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "family": "flood",
+      "onset": "2026-10-29T17:25:00-05:00",
+      "ends": "2026-10-30T13:00:00-05:00",
+      "area": "Real; Uvalde"
+    },
+    {
+      "state": "TX",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "family": "flood",
+      "onset": "2026-10-29T17:25:00-05:00",
+      "ends": "2026-10-30T13:00:00-05:00",
+      "area": "Val Verde; Edwards; Kinney; Maverick"
+    },
+    {
+      "state": "TX",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "family": "flood",
+      "onset": "2026-10-29T13:50:00-06:00",
+      "ends": "2026-10-30T18:00:00-06:00",
+      "area": "Guadalupe Mountains Above 7000 Feet"
+    },
+    {
+      "state": "TX",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "family": "flood",
+      "onset": "2026-10-29T13:50:00-06:00",
+      "ends": "2026-10-30T18:00:00-06:00",
+      "area": "Guadalupe Mountains of Eddy County; Eddy County Plains; Northern Lea County; Central Lea County; Southern Lea County; Gaines; Dawson; Borden; Scurry; Andrews; Martin; Howard; Mitchell; Loving; Winkler; Ector; Midland; Glasscock; Ward; Crane; Upton; Reagan; Pecos; Terrell; Guadalupe and Delaware Mountains; Van Horn and Highway 54 Corridor; Eastern Culberson County; Reeves County Plains; Chinati Mountains; Marfa Plateau; Davis Mountains; Davis Mountains Foothills; Central Brewster County; Chisos Basin; Presidio Valley; Lower Brewster County"
+    },
+    {
+      "state": "TX",
+      "event": "Coastal Flood Statement",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "family": "flood",
+      "onset": "2026-10-29T14:12:00-05:00",
+      "ends": "2026-10-30T07:00:00-05:00",
+      "area": "Kenedy Island; Willacy Island; Cameron Island"
+    },
+    {
+      "state": "TX",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "family": "flood",
+      "onset": "2026-10-29T12:05:00-06:00",
+      "ends": "2026-10-30T06:00:00-06:00",
+      "area": "West Slopes Sacramento Mountains Below 7500 Feet; Sacramento Mountains Above 7500 Feet; East Slopes Sacramento Mountains Below 7500 Feet; Otero Mesa; Northern Hudspeth Highlands/Hueco Mountains; Salt Basin; Southern Hudspeth Highlands; Rio Grande Valley of Eastern El Paso/Western Hudspeth Counties; Rio Grande Valley of Eastern Hudspeth County"
+    },
+    {
+      "state": "TX",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "family": "flood",
+      "onset": "2026-10-29T16:00:00-05:00",
+      "ends": "2026-10-30T20:00:00-05:00",
+      "area": "Parmer; Castro; Swisher; Briscoe; Hall; Childress; Bailey; Lamb; Hale; Floyd; Motley; Cottle; Cochran; Hockley; Lubbock; Crosby; Dickens; King; Yoakum; Terry; Lynn; Garza; Kent; Stonewall"
+    },
+    {
+      "state": "TX",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "family": "flood",
+      "onset": "2026-10-29T11:00:00-05:00",
+      "ends": "2026-10-30T16:00:00-05:00",
+      "area": "Irion; Crockett; Schleicher; Sutton; Kimble"
+    },
+    {
+      "state": "WA",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "family": "heat_cold",
+      "onset": "2026-10-31T00:00:00-07:00",
+      "ends": "2026-10-31T09:00:00-07:00",
+      "area": "Lowlands of Lewis and Southern Thurston Counties"
+    },
+    {
+      "state": "WA",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "family": "heat_cold",
+      "onset": "2026-10-31T00:00:00-07:00",
+      "ends": "2026-10-31T09:00:00-07:00",
+      "area": "Middle Chehalis River Valley"
+    },
+    {
+      "state": "WA",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "family": "heat_cold",
+      "onset": "2026-10-31T00:00:00-07:00",
+      "ends": "2026-10-31T09:00:00-07:00",
+      "area": "Central Oregon Coast Range Lowlands; Tualatin Valley; West Central Willamette Valley; East Central Willamette Valley; Clackamas County Cascade Foothills; North Clark County Lowlands"
+    },
+    {
+      "state": "WA",
+      "event": "Frost Advisory",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "family": "heat_cold",
+      "onset": "2026-10-31T00:00:00-07:00",
+      "ends": "2026-10-31T09:00:00-07:00",
+      "area": "Clatsop County Coast; Tillamook County Coast; Central Coast of Oregon; Central Oregon Coast Range; Lower Columbia River; Inner Portland Metro; East Portland Metro; Outer Southeast Portland Metro; West Columbia River Gorge of Oregon above 500 ft; Cascade Foothills of Marion and Linn Counties; Lane County Cascade Foothills; Willapa Hills; Cowlitz County Lowlands; Inner Vancouver Metro; East Clark County Lowlands"
+    }
+  ],
+  "alert_count": 41
+}

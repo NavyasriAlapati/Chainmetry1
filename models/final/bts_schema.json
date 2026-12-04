@@ -1,0 +1,46 @@
+{
+  "numeric": [
+    "supplier_risk_score",
+    "historical_otif",
+    "defect_rate_pct",
+    "financial_stress_score",
+    "inventory_shortage_flag",
+    "expected_backorder_days",
+    "port_congestion_index",
+    "avg_port_wait_hours",
+    "disruption_severity",
+    "news_event_score",
+    "scheduled_transit_days",
+    "supplier_late_rate_90d",
+    "port_wx_severity",
+    "dest_wx_severity",
+    "wx_event_days",
+    "gscpi_lag1",
+    "us_total_waiting",
+    "la_lb_waiting",
+    "savannah_waiting",
+    "other_ports_waiting",
+    "us_waiting_4week_avg",
+    "us_waiting_weekly_change"
+  ],
+  "categorical": [
+    "shipping_service",
+    "transport_mode"
+  ],
+  "categories": [
+    [
+      "Expedited",
+      "Express",
+      "Priority",
+      "Standard"
+    ],
+    [
+      "Air",
+      "Ocean",
+      "Ocean+Rail"
+    ]
+  ],
+  "threshold": 0.38,
+  "profile": "historical_bts_challenger",
+  "warning": "Historical experiment with retrospective weather. Not an operational forecast."
+}

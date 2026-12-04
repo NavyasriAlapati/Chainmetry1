@@ -1,0 +1,42 @@
+{
+  "intercept": -1.0837,
+  "coefficients": {
+    "z_supplier_risk_score": 0.35,
+    "z_historical_otif": -0.25,
+    "z_defect_rate_pct": 0.15,
+    "z_financial_stress_score": 0.15,
+    "inventory_shortage_flag": 0.45,
+    "z_expected_backorder_days": 0.2,
+    "z_port_congestion_index": 0.35,
+    "z_avg_port_wait_hours": 0.1,
+    "z_disruption_severity": 0.3,
+    "z_news_event_score": 0.1,
+    "wx_port_hinge_ocean": 2.0,
+    "wx_dest_hinge": 1.2,
+    "gscpi_lag1": 0.25,
+    "shortage_x_congestion": 0.3
+  },
+  "service_effect": {
+    "Standard": 0.35,
+    "Expedited": 0.0,
+    "Express": -0.25,
+    "Priority": -0.45
+  },
+  "mode_effect": {
+    "Air": -0.1,
+    "Ocean": 0.0,
+    "Ocean+Rail": 0.2
+  },
+  "wx_hinge_start": 20.0,
+  "latent_noise_sd": 0.3,
+  "target_late_rate": 0.35,
+  "seed": 42,
+  "external_sources": {
+    "weather": [
+      "OFFLINE_SIMULATED"
+    ],
+    "gscpi": [
+      "OFFLINE_SIMULATED"
+    ]
+  }
+}

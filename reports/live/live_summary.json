@@ -1,0 +1,38 @@
+{
+  "mode": "FIXTURE (nws_alerts_sample.json)",
+  "orders_scored": 300,
+  "alerts_raised": 88,
+  "high_risk": 36,
+  "nws_alerts": 7,
+  "states_with_alerts": [
+    "AZ",
+    "GA",
+    "IL",
+    "NJ",
+    "TX",
+    "WA"
+  ],
+  "plan": {
+    "candidates_with_positive_benefit": 14,
+    "selected": 14,
+    "spend_usd": 2461.39,
+    "expected_net_benefit_usd": 355.04,
+    "expected_late_shipments_avoided": 2.8,
+    "action_mix": {
+      "Upgrade to Priority": 7,
+      "Upgrade to Expedited": 3,
+      "Switch to alternate route": 2,
+      "Upgrade to Express": 2
+    }
+  },
+  "drift_psi": {
+    "port_wx_severity": 3.2255,
+    "dest_wx_severity": 1.9936,
+    "wx_event_days": 0.9902
+  },
+  "drift_flag": {
+    "port_wx_severity": "DRIFT",
+    "dest_wx_severity": "DRIFT",
+    "wx_event_days": "DRIFT"
+  }
+}
