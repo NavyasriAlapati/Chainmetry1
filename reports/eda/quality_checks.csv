@@ -1,0 +1,11 @@
+,count
+invalid_order_dates,0
+invalid_eta_dates,0
+invalid_actual_dates,0
+actual_before_order,0
+ship_before_order,0
+label_mismatches,0
+missing_target,0
+alternate_cost_sentinel,2343
+alternate_transit_sentinel,2343
+test_ids_not_in_dataset,0

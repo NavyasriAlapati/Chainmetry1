@@ -1,0 +1,4 @@
+stage,rows,columns,missing_cells,duplicate_rows,duplicate_shipment_ids,late_rate
+raw,50000,49,11964,0,0,0.35024
+cleaned,20000,52,0,0,0,0.35025
+model_ready,20000,61,1471,0,0,0.35105

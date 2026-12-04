@@ -1,0 +1,2 @@
+planned,attempted,accepted,fallbacks,acceptance_pct,baseline_allowlist_pct,delivered_assistant_allowlist_pct,accepted_only_allowlist_pct,accepted_wording_changed_pct,baseline_median_seconds,assistant_median_seconds_all_attempts,accepted_median_seconds
+30,30,30,0,100.0,100.0,100.0,100.0,96.66666666666667,4.783499997529361e-05,1.252786631499987,1.252786631499987

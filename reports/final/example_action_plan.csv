@@ -1,0 +1,4 @@
+shipment_id,receiver_id,receiver_budget_usd,action,risk_now,risk_after,action_cost_usd,net_benefit_usd,benefit_per_dollar,selected_within_budget
+SH006337,R001,25000,Upgrade to Expedited,0.7385,0.5526,143.23,42.6,0.29742371342680374,True
+SH029367,R004,32000,Upgrade to Expedited,0.5526,0.4239,117.06,11.65,0.09952160958935823,True
+SH000155,R003,40000,Upgrade to Expedited,0.4239,0.2857,133.86,4.34,0.03242193450312184,True

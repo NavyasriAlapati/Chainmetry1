@@ -1,0 +1,4 @@
+model,observed_auc_lift,ci_lower,ci_upper,unique_bts_weeks
+XGBoost,0.0091,0.0002,0.0212,5
+LightGBM,0.0015,-0.0207,0.0123,5
+CatBoost,0.0067,-0.0005,0.0155,5

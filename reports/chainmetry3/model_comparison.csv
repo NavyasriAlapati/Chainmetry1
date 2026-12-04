@@ -1,0 +1,4 @@
+model,test_roc_auc,test_pr_auc,test_brier,precision,recall,f1,threshold_from_validation,alert_rate,test_expected_cost,savings_vs_naive_percent,train_seconds,prediction_ms_per_record
+XGBoost,0.7106,0.5186,0.1877,0.5232,0.4887,0.5054,0.39,0.2888,1032800.0,22.83,9.205,0.0149
+LightGBM,0.705,0.5131,0.1889,0.5155,0.4666,0.4898,0.41,0.2799,1061800.0,20.67,4.799,0.0185
+CatBoost,0.716,0.5238,0.1863,0.5512,0.4132,0.4723,0.39,0.2318,1080600.0,19.26,5.404,0.0026

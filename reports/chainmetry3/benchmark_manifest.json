@@ -1,0 +1,12 @@
+{
+  "data_mode": "SYNTHETIC shipment and simulated outcome labels, with external signals from existing dataset",
+  "existing_project_data_mode": "OFFLINE_DEMO (simulated weather) - rerun with --weather noaa for real results",
+  "split_counts": {
+    "train": 12655,
+    "validation": 2501,
+    "test": 4844
+  },
+  "split_policy": "Existing Chainmetry chronological split; validation-only calibration/threshold selection",
+  "no_real_arrival_labels": true,
+  "note": "Benchmark is not proof of actual vessel or shipment arrival forecasting accuracy."
+}

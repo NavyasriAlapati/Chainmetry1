@@ -1,0 +1,202 @@
+[
+ {
+  "id": "urn:test:1",
+  "type": "Feature",
+  "properties": {
+   "id": "urn:test:1",
+   "areaDesc": "Test zone, TX",
+   "geocode": {
+    "UGC": [
+     "TXZ001"
+    ]
+   },
+   "sent": "2026-10-12T12:00:00Z",
+   "effective": "2026-10-13T00:00:00Z",
+   "onset": "2026-10-13T00:00:00Z",
+   "expires": "2026-10-16T00:00:00Z",
+   "ends": "2026-10-16T00:00:00Z",
+   "status": "Actual",
+   "messageType": "Alert",
+   "severity": "Extreme",
+   "certainty": "Likely",
+   "urgency": "Expected",
+   "event": "Hurricane Warning",
+   "headline": "TEST FIXTURE Hurricane Warning"
+  }
+ },
+ {
+  "id": "urn:test:2",
+  "type": "Feature",
+  "properties": {
+   "id": "urn:test:2",
+   "areaDesc": "Test zone, TX",
+   "geocode": {
+    "UGC": [
+     "TXZ001"
+    ]
+   },
+   "sent": "2026-10-12T12:00:00Z",
+   "effective": "2026-10-13T06:00:00Z",
+   "onset": "2026-10-13T06:00:00Z",
+   "expires": "2026-10-15T06:00:00Z",
+   "ends": "2026-10-15T06:00:00Z",
+   "status": "Actual",
+   "messageType": "Alert",
+   "severity": "Severe",
+   "certainty": "Likely",
+   "urgency": "Expected",
+   "event": "Flash Flood Watch",
+   "headline": "TEST FIXTURE Flash Flood Watch"
+  }
+ },
+ {
+  "id": "urn:test:3",
+  "type": "Feature",
+  "properties": {
+   "id": "urn:test:3",
+   "areaDesc": "Test zone, GA",
+   "geocode": {
+    "UGC": [
+     "GAZ001"
+    ]
+   },
+   "sent": "2026-10-12T12:00:00Z",
+   "effective": "2026-10-15T00:00:00Z",
+   "onset": "2026-10-15T00:00:00Z",
+   "expires": "2026-10-17T00:00:00Z",
+   "ends": "2026-10-17T00:00:00Z",
+   "status": "Actual",
+   "messageType": "Alert",
+   "severity": "Severe",
+   "certainty": "Likely",
+   "urgency": "Expected",
+   "event": "Tropical Storm Watch",
+   "headline": "TEST FIXTURE Tropical Storm Watch"
+  }
+ },
+ {
+  "id": "urn:test:4",
+  "type": "Feature",
+  "properties": {
+   "id": "urn:test:4",
+   "areaDesc": "Test zone, WA",
+   "geocode": {
+    "UGC": [
+     "WAZ001"
+    ]
+   },
+   "sent": "2026-10-12T12:00:00Z",
+   "effective": "2026-10-12T12:00:00Z",
+   "onset": "2026-10-12T12:00:00Z",
+   "expires": "2026-10-13T12:00:00Z",
+   "ends": "2026-10-13T12:00:00Z",
+   "status": "Actual",
+   "messageType": "Alert",
+   "severity": "Moderate",
+   "certainty": "Likely",
+   "urgency": "Expected",
+   "event": "Gale Warning",
+   "headline": "TEST FIXTURE Gale Warning"
+  }
+ },
+ {
+  "id": "urn:test:5",
+  "type": "Feature",
+  "properties": {
+   "id": "urn:test:5",
+   "areaDesc": "Test zone, IL",
+   "geocode": {
+    "UGC": [
+     "ILZ001"
+    ]
+   },
+   "sent": "2026-10-12T12:00:00Z",
+   "effective": "2026-10-12T15:00:00Z",
+   "onset": "2026-10-12T15:00:00Z",
+   "expires": "2026-10-12T23:00:00Z",
+   "ends": "2026-10-12T23:00:00Z",
+   "status": "Actual",
+   "messageType": "Alert",
+   "severity": "Minor",
+   "certainty": "Likely",
+   "urgency": "Expected",
+   "event": "Wind Advisory",
+   "headline": "TEST FIXTURE Wind Advisory"
+  }
+ },
+ {
+  "id": "urn:test:6",
+  "type": "Feature",
+  "properties": {
+   "id": "urn:test:6",
+   "areaDesc": "Test zone, AZ",
+   "geocode": {
+    "UGC": [
+     "AZZ001"
+    ]
+   },
+   "sent": "2026-10-12T12:00:00Z",
+   "effective": "2026-10-12T18:00:00Z",
+   "onset": "2026-10-12T18:00:00Z",
+   "expires": "2026-10-13T03:00:00Z",
+   "ends": "2026-10-13T03:00:00Z",
+   "status": "Actual",
+   "messageType": "Alert",
+   "severity": "Severe",
+   "certainty": "Likely",
+   "urgency": "Expected",
+   "event": "Red Flag Warning",
+   "headline": "TEST FIXTURE Red Flag Warning"
+  }
+ },
+ {
+  "id": "urn:test:7",
+  "type": "Feature",
+  "properties": {
+   "id": "urn:test:7",
+   "areaDesc": "Test zone, NJ",
+   "geocode": {
+    "UGC": [
+     "NJZ001"
+    ]
+   },
+   "sent": "2026-10-12T12:00:00Z",
+   "effective": "2026-10-14T00:00:00Z",
+   "onset": "2026-10-14T00:00:00Z",
+   "expires": "2026-10-14T12:00:00Z",
+   "ends": "2026-10-14T12:00:00Z",
+   "status": "Actual",
+   "messageType": "Alert",
+   "severity": "Minor",
+   "certainty": "Likely",
+   "urgency": "Expected",
+   "event": "Coastal Flood Advisory",
+   "headline": "TEST FIXTURE Coastal Flood Advisory"
+  }
+ },
+ {
+  "id": "urn:test:8",
+  "type": "Feature",
+  "properties": {
+   "id": "urn:test:8",
+   "areaDesc": "Test zone, NY",
+   "geocode": {
+    "UGC": [
+     "NYZ001"
+    ]
+   },
+   "sent": "2026-10-12T12:00:00Z",
+   "effective": "2026-10-12T12:00:00Z",
+   "onset": "2026-10-12T12:00:00Z",
+   "expires": "2026-10-12T13:00:00Z",
+   "ends": "2026-10-12T13:00:00Z",
+   "status": "Test",
+   "messageType": "Alert",
+   "severity": "Unknown",
+   "certainty": "Likely",
+   "urgency": "Expected",
+   "event": "Test Message",
+   "headline": "TEST FIXTURE Test Message"
+  }
+ }
+]

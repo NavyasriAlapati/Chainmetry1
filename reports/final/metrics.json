@@ -1,0 +1,246 @@
+{
+  "profile": "operations_only_mature_cohorts",
+  "data_rows": 20000,
+  "stages": {
+    "train": {
+      "rows": 5157,
+      "first_order": "2022-12-27",
+      "last_order": "2023-06-30",
+      "outcomes_available_before": "2023-10-01",
+      "late_rate": 0.3918945123133605
+    },
+    "tuning": {
+      "rows": 1691,
+      "first_order": "2023-10-01",
+      "last_order": "2023-11-30",
+      "outcomes_available_before": "2024-03-01",
+      "late_rate": 0.3282081608515671
+    },
+    "calibration": {
+      "rows": 884,
+      "first_order": "2024-03-01",
+      "last_order": "2024-03-31",
+      "outcomes_available_before": "2024-07-01",
+      "late_rate": 0.3778280542986425
+    },
+    "policy": {
+      "rows": 811,
+      "first_order": "2024-07-01",
+      "last_order": "2024-07-31",
+      "outcomes_available_before": "2024-11-01",
+      "late_rate": 0.30209617755856966
+    },
+    "test": {
+      "rows": 1552,
+      "first_order": "2024-11-01",
+      "last_order": "2024-12-30",
+      "outcomes_available_before": null,
+      "late_rate": 0.3292525773195876
+    }
+  },
+  "results": {
+    "baseline": {
+      "roc_auc": 0.5960906173688929,
+      "average_precision": 0.4054996831294987,
+      "brier": 0.2153395265340805,
+      "at_threshold": {
+        "threshold": 0.46,
+        "precision": 0.5,
+        "recall": 0.1448,
+        "f1": 0.2246,
+        "alert_rate": 0.0954
+      },
+      "threshold_exact": 0.46,
+      "expected_cost": 466600.0,
+      "alert_none_cost": 511000.0,
+      "alert_all_cost": 416400.0,
+      "savings_vs_best_naive_pct": -12.055715658021127,
+      "policy_alert_rate": 0.12083847102342787
+    },
+    "operations": {
+      "roc_auc": 0.6869316910768097,
+      "average_precision": 0.5179541971110194,
+      "brier": 0.1985882967710495,
+      "at_threshold": {
+        "threshold": 0.29,
+        "precision": 0.5289,
+        "recall": 0.4658,
+        "f1": 0.4953,
+        "alert_rate": 0.2899
+      },
+      "threshold_exact": 0.29,
+      "expected_cost": 357800.0,
+      "alert_none_cost": 511000.0,
+      "alert_all_cost": 416400.0,
+      "savings_vs_best_naive_pct": 14.07300672430355,
+      "policy_alert_rate": 0.3366214549938348
+    }
+  },
+  "unused_waiting_period_rows": 9905,
+  "excluded_features": [
+    "port_wx_severity",
+    "dest_wx_severity",
+    "wx_event_days",
+    "gscpi_lag1"
+  ],
+  "chosen_model": "operations (predeclared)",
+  "costs": {
+    "missed_late": 1000.0,
+    "false_alert": 400.0,
+    "policy_alert_cap": 0.4
+  },
+  "bts": {
+    "prediction_rows": 790,
+    "verified_comparisons": [
+      {
+        "model": "XGBoost",
+        "variant": "Baseline",
+        "roc_auc": 0.7092464256727227,
+        "average_precision": 0.496781129665946,
+        "brier": 0.18389849825458338,
+        "at_threshold": {
+          "threshold": 0.35,
+          "precision": 0.4732,
+          "recall": 0.6184,
+          "f1": 0.5361,
+          "alert_rate": 0.3772
+        },
+        "threshold_exact": 0.3499999999999999,
+        "expected_cost": 149800.0,
+        "alert_none_cost": 228000.0,
+        "alert_all_cost": 224800.0,
+        "savings_vs_best_naive_pct": 33.362989323843415
+      },
+      {
+        "model": "LightGBM",
+        "variant": "Baseline",
+        "roc_auc": 0.6997252918773802,
+        "average_precision": 0.48764440529166436,
+        "brier": 0.1865541194913161,
+        "at_threshold": {
+          "threshold": 0.355,
+          "precision": 0.4476,
+          "recall": 0.5614,
+          "f1": 0.4981,
+          "alert_rate": 0.362
+        },
+        "threshold_exact": 0.3549999999999999,
+        "expected_cost": 163200.0,
+        "alert_none_cost": 228000.0,
+        "alert_all_cost": 224800.0,
+        "savings_vs_best_naive_pct": 27.402135231316727
+      },
+      {
+        "model": "CatBoost",
+        "variant": "Baseline",
+        "roc_auc": 0.723629581070113,
+        "average_precision": 0.5159997536943147,
+        "brier": 0.17999608144256568,
+        "at_threshold": {
+          "threshold": 0.36,
+          "precision": 0.4715,
+          "recall": 0.5439,
+          "f1": 0.5051,
+          "alert_rate": 0.3329
+        },
+        "threshold_exact": 0.3599999999999999,
+        "expected_cost": 159600.0,
+        "alert_none_cost": 228000.0,
+        "alert_all_cost": 224800.0,
+        "savings_vs_best_naive_pct": 29.00355871886121
+      },
+      {
+        "model": "XGBoost",
+        "variant": "BTS-enhanced",
+        "roc_auc": 0.7183149154023849,
+        "average_precision": 0.5143775349147361,
+        "brier": 0.18160419126576144,
+        "at_threshold": {
+          "threshold": 0.36,
+          "precision": 0.4727,
+          "recall": 0.5702,
+          "f1": 0.5169,
+          "alert_rate": 0.3481
+        },
+        "threshold_exact": 0.3599999999999999,
+        "expected_cost": 156000.0,
+        "alert_none_cost": 228000.0,
+        "alert_all_cost": 224800.0,
+        "savings_vs_best_naive_pct": 30.604982206405694
+      },
+      {
+        "model": "LightGBM",
+        "variant": "BTS-enhanced",
+        "roc_auc": 0.7012315040269713,
+        "average_precision": 0.49934371089187674,
+        "brier": 0.1856935736256523,
+        "at_threshold": {
+          "threshold": 0.36,
+          "precision": 0.4231,
+          "recall": 0.5307,
+          "f1": 0.4708,
+          "alert_rate": 0.362
+        },
+        "threshold_exact": 0.3599999999999999,
+        "expected_cost": 173000.0,
+        "alert_none_cost": 228000.0,
+        "alert_all_cost": 224800.0,
+        "savings_vs_best_naive_pct": 23.04270462633452
+      },
+      {
+        "model": "CatBoost",
+        "variant": "BTS-enhanced",
+        "roc_auc": 0.7303646125991134,
+        "average_precision": 0.525548724640403,
+        "brier": 0.17863129998420577,
+        "at_threshold": {
+          "threshold": 0.38,
+          "precision": 0.4918,
+          "recall": 0.5263,
+          "f1": 0.5085,
+          "alert_rate": 0.3089
+        },
+        "threshold_exact": 0.3799999999999999,
+        "expected_cost": 157600.0,
+        "alert_none_cost": 228000.0,
+        "alert_all_cost": 224800.0,
+        "savings_vs_best_naive_pct": 29.893238434163706
+      }
+    ],
+    "alignment_check": "Dates/outcomes match; original predictions have no shipment IDs.",
+    "port_records": 113,
+    "quality_exceptions": 1,
+    "joined_rows": 20000,
+    "fresh_matches": 8297,
+    "test_bts_weeks": 5,
+    "release_lag_days_assumed": 7,
+    "status": "Historical experiment with simulated weather/GSCPI.",
+    "saved_model_independent_verification": {
+      "roc_auc": 0.7303646125991134,
+      "average_precision": 0.525548724640403,
+      "max_saved_probability_difference": 1.1102230246251565e-16,
+      "sklearn": "1.6.1",
+      "rows": 790
+    },
+    "portable_model": "models/final/bts_challenger.cbm"
+  },
+  "limitations": [
+    "Shipment records and outcomes are synthetic; this is a research demonstration.",
+    "Operational attributes are assumed available at order time; source event timestamps do not exist.",
+    "Historical weather and GSCPI are excluded from the serving model pending as-of source verification.",
+    "Earlier experiments inspected overlapping dates; this diagnostic rerun is not a fresh independent test.",
+    "Rolling history updates with outcomes delivered before each order, while the model remains frozen.",
+    "BTS experiments assume a seven-day publication lag and cover only five test observation weeks.",
+    "Recommendation effects are associational estimates using assumed costs, not causal savings or carrier quotes."
+  ],
+  "source_sha256": "d4eaa20bd3402af1c57b2064de82d5fd9514f1c1fd8412d0472fdbacafd1af52",
+  "environment": {
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "scikit-learn": "1.8.0",
+    "xgboost": "3.4.1",
+    "shap": "0.54.1",
+    "catboost": "1.2.10"
+  },
+  "python": "3.12.14"
+}

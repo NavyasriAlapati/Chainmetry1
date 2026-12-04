@@ -1,0 +1,7 @@
+{
+  "roc_auc": 0.7303646125991134,
+  "average_precision": 0.525548724640403,
+  "max_saved_probability_difference": 1.1102230246251565e-16,
+  "sklearn": "1.6.1",
+  "rows": 790
+}
